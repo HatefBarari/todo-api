@@ -1,0 +1,16 @@
+server:
+  port: 8080
+  mode: development
+
+mongo:
+  uri: "mongodb://localhost:27017"
+  dbname: "echotodo"
+
+auth:
+  access_secret: "dev-access-secret"
+  refresh_secret: "dev-refresh-secret"
+  access_ttl_min: 15
+  refresh_ttl_hour: 168 # 7 روز
+
+log:
+  level: "debug"

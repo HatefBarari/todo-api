@@ -1,0 +1,7 @@
+{"level":"info","ts":"2025-10-12T16:46:34.218+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T16:48:32.424+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T16:54:30.047+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T16:55:50.391+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T18:04:06.097+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T18:05:19.974+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
+{"level":"info","ts":"2025-10-12T18:05:35.874+0330","caller":"mongo/client.go:31","msg":"mongo connected"}
